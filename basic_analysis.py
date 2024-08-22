@@ -12,4 +12,3 @@ sample_size = analysis.solve_power(effect_size=effect_size, alpha=alpha, power=p
 
 # Print the required sample size per group
 print(f"Required sample size per group: {int(sample_size)}")
-

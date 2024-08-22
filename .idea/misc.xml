@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.12 (power-analysis)" />
+  </component>
   <component name="GithubDefaultAccount">
     <option name="defaultAccountId" value="ffa8fe42-fbca-48f6-8e26-ccd3a52a73cf" />
   </component>
